@@ -1,0 +1,83 @@
+owner: atanasopulo
+repo: lexar-estado
+
+sites:
+  - name: Sitio web
+    url: https://lex.ar
+  - name: API
+    url: https://api.lex.ar/health
+    __dangerous__body_down_if_text_missing: '"status":"ok"'
+  - name: Días inhábiles
+    slug: dias-inhabiles
+    url: https://api.lex.ar/inhabiles?desde=2026-12-31&hasta=2026-12-31
+    __dangerous__body_down_if_text_missing: '"fuentes"'
+    __dangerous__body_degraded: '"al_dia":false'
+
+status-website:
+  baseUrl: /lexar-estado
+  name: Estado de lex.ar
+  introTitle: "Estado de lex.ar"
+  introMessage: Funcionamiento de la plataforma, revisado cada 5 minutos.
+  navbar:
+    - title: Estado
+      href: /
+    - title: lex.ar
+      href: https://lex.ar
+
+skipDescriptionUpdate: true
+skipTopicsUpdate: true
+skipHomepageUpdate: true
+
+secrets:
+  - NOTIFICATION_TELEGRAM
+  - NOTIFICATION_TELEGRAM_BOT_KEY
+  - NOTIFICATION_TELEGRAM_CHAT_ID
+  - NOTIFICATIONS_DOWN_MESSAGE
+  - NOTIFICATIONS_UP_MESSAGE
+
+i18n:
+  locale: es-AR
+  activeIncidents: Problemas en curso
+  allSystemsOperational: Todo funciona con normalidad
+  incidentReport: "Ver caída n.º $NUMBER →"
+  activeIncidentSummary: "Desde el $DATE, con $POSTS novedades"
+  incidentTitle: "Caída n.º $NUMBER"
+  incidentDetails: Detalle
+  incidentFixed: Resuelta
+  incidentOngoing: En curso
+  incidentOpenedAt: Empezó
+  incidentClosedAt: Terminó
+  incidentViewOnGitHub: Ver en GitHub
+  incidentCommentSummary: "$DATE, por $AUTHOR"
+  incidentBack: ← Volver a todas las caídas
+  pastIncidents: Caídas anteriores
+  pastIncidentsResolved: "Resuelta en $MINUTES minutos, con $POSTS novedades"
+  liveStatus: Estado actual
+  overallUptime: "Funcionamiento: $UPTIME"
+  overallUptimeTitle: Funcionamiento
+  averageResponseTime: "Respuesta promedio: $TIMEms"
+  averageResponseTimeTitle: Respuesta promedio
+  sevelDayResponseTime: Respuesta en 7 días
+  responseTimeMs: Tiempo de respuesta (ms)
+  up: Funciona
+  down: Caído
+  degraded: Con demoras
+  loading: Cargando
+  footer: "Hecho con [Upptime](https://upptime.js.org)"
+  errorTitle: No se pudo cargar el estado
+  errorIntro: Hubo un error al buscar los últimos datos.
+  errorText: Probá de nuevo en unos minutos.
+  errorHome: Ir al inicio
+  rateLimitExceededTitle: Demasiadas consultas
+  rateLimitExceededIntro: Superaste la cantidad de consultas por hora. Probá de nuevo más tarde.
+  pastScheduledMaintenance: Mantenimientos anteriores
+  scheduledMaintenance: Mantenimiento programado
+  scheduledMaintenanceSummaryStarted: "Empezó el $DATE, por $DURATION minutos"
+  scheduledMaintenanceSummaryStarts: "Empieza el $DATE, por $DURATION minutos"
+  startedAt: Empezó
+  startsAt: Empieza
+  duration: Duración
+  durationMin: "$DURATION minutos"
+  incidentCompleted: Terminado
+  incidentScheduled: Programado
+  durationAll: todo
