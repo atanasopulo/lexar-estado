@@ -14,7 +14,7 @@ sites:
     __dangerous__body_degraded: '"al_dia":false'
 
 status-website:
-  baseUrl: /lexar-estado
+  cname: estado.lex.ar
   name: Estado de lex.ar
   introTitle: "Estado de lex.ar"
   introMessage: Funcionamiento de la plataforma, revisado cada 5 minutos.
