@@ -5,7 +5,7 @@ on:
     paths:
       - ".upptimerc.yml"
   schedule:
-    - cron: "0 1 * * *"
+    - cron: "47 1 * * *"
   repository_dispatch:
     types: [static_site]
   workflow_dispatch:
