@@ -12,6 +12,34 @@ sites:
     url: https://api.lex.ar/inhabiles?desde=2026-12-31&hasta=2026-12-31
     __dangerous__body_down_if_text_missing: '"fuentes"'
     __dangerous__body_degraded: '"al_dia":false'
+  - name: Buscador
+    slug: buscador
+    url: https://api.lex.ar/estado
+    __dangerous__body_down_if_text_missing: '"buscador":true'
+  - name: SAIJ
+    slug: saij
+    url: https://api.lex.ar/estado
+    __dangerous__body_down_if_text_missing: '"saij":true'
+  - name: Corte Suprema (CSJN)
+    slug: csjn
+    url: https://api.lex.ar/estado
+    __dangerous__body_down_if_text_missing: '"csjn":true'
+  - name: JUBA
+    slug: juba
+    url: https://api.lex.ar/estado
+    __dangerous__body_down_if_text_missing: '"juba":true'
+  - name: InfoLeg
+    slug: infoleg
+    url: https://api.lex.ar/estado
+    __dangerous__body_down_if_text_missing: '"infoleg":true'
+  - name: Normas PBA
+    slug: normasba
+    url: https://api.lex.ar/estado
+    __dangerous__body_down_if_text_missing: '"normasba":true'
+  - name: Boletines municipales (SIBOM)
+    slug: sibom
+    url: https://api.lex.ar/estado
+    __dangerous__body_down_if_text_missing: '"sibom":true'
 
 status-website:
   cname: estado.lex.ar
